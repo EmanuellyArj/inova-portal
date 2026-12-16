@@ -1,42 +1,47 @@
 # INOVA | Innovation & Automation Hub
 
-**Conectando negócio, tecnologia e eficiência operacional.**
+**Da automação pontual à gestão estratégica da inovação.**
 
-A INOVA nasceu de uma necessidade real: automações distribuídas em pastas de rede, dificuldade de localizar soluções e pouca visibilidade sobre o impacto das entregas de inovação.
+[Explorar demonstração interativa](https://emanuellyarj.github.io/inova-portal/) · [Consultar código-fonte](./index.html)
 
-## A solução
+## Contexto estratégico
 
-Concepção de um portal corporativo que transforma um acervo disperso em uma plataforma de gestão e comunicação de inovação.
+Na liderança de Inovação, o desafio não se limita a desenvolver automações: envolve transformar entregas tecnológicas em capacidade operacional, visibilidade gerencial e conhecimento acessível à organização.
 
-- Dashboard de produtividade, horas liberadas e valor estimado do tempo.
-- Catálogo de automações por departamento, ano e tecnologia.
-- Gestão de projetos, prioridades e previsões de entrega.
-- Calculadora de impacto, solicitações de automação e guias de orientação.
-- Espaço de gestão com cadastro e edição de registros.
+A dispersão das soluções em pastas de rede dificultava a descoberta de recursos existentes, a gestão do portfólio e a comunicação do valor gerado ao negócio.
 
-## Stack
+## Decisão de produto
+
+Concebi a INOVA como um ponto central de governança do portfólio de inovação, estruturado em três dimensões:
+
+| Dimensão | Proposta de valor |
+| --- | --- |
+| **Inteligência de negócio** | Traduzir entregas técnicas em indicadores de tempo, produtividade e valor econômico estimado. |
+| **Governança de inovação** | Consolidar soluções, organizar demandas, priorizar projetos e dar transparência às entregas. |
+| **Adoção tecnológica** | Democratizar o acesso às automações e ao conhecimento, reduzindo barreiras para os colaboradores. |
+
+A experiência foi desenhada para atender simultaneamente à diretoria, às áreas operacionais e à liderança de inovação, com navegação sem login individual no ambiente interno previsto e gestão administrativa centralizada.
+
+## Implementação técnica
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-663399?logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-HTML5, CSS3 (Grid, Flexbox e layout responsivo), JavaScript Vanilla, SVG e LocalStorage. O protótipo inclui filtros, formulários dinâmicos, cálculos de impacto e operações locais de cadastro, edição e exclusão.
+Protótipo interativo desenvolvido com **HTML5, CSS3, JavaScript Vanilla, SVG e LocalStorage**, sem dependências de build. A implementação contempla interface responsiva, filtros multidimensionais, formulários condicionais, cálculo de impacto e operações locais de gestão de registros.
 
-## Competências aplicadas
+A escolha por uma arquitetura inicialmente estática permitiu validar requisitos, experiência e fluxos de negócio antes de investir em infraestrutura e integração.
 
-- **Business analysis:** identificação de problemas operacionais e tradução de necessidades em requisitos.
-- **Product thinking e UX/UI:** prototipagem iterativa, arquitetura da informação e simplificação da experiência.
-- **Front-end:** desenvolvimento assistido por IA de uma interface interativa, com regras de negócio e persistência local.
-- **Process improvement:** priorização de demandas e definição de indicadores de impacto operacional.
+## Liderança e execução
 
-## Executar
+Minha atuação conecta diagnóstico de negócio, definição de estratégia de produto, priorização de requisitos, desenho da experiência e desenvolvimento assistido por IA. O projeto evidencia uma abordagem orientada à resolução de problemas, à adoção de tecnologia e à mensuração de valor — não apenas à entrega de software.
 
-Abra o arquivo `index.html` no navegador. Não há dependências de instalação ou build.
+## Estágio do produto
 
-## Status
+Este repositório apresenta a prova de conceito interativa, com dados fictícios e persistência local. Não representa resultados operacionais aferidos nem um ambiente corporativo em produção. A evolução prevista contempla API, banco de dados, autenticação administrativa e implantação segura.
 
-Protótipo interativo de portfólio. Os dados, indicadores e caminhos de rede são fictícios. A área de gestão é demonstrativa, sem autenticação real; os registros persistem apenas no navegador. A próxima etapa prevê API, banco de dados, autenticação segura e implantação corporativa.
+Para executar localmente, abra o arquivo `index.html` no navegador.
 
 ---
 
-**Emanuelly** · Business & Technology · Automation · Innovation
+**Emanuelly | Innovation Leadership · Business & Technology · Digital Transformation**
