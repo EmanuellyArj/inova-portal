@@ -2,45 +2,81 @@
 
 **Da automação pontual à gestão estratégica da inovação.**
 
-[Explorar demonstração interativa](https://emanuellyarj.github.io/inova-portal/) · [Consultar código-fonte](./index.html)
+[Explorar demonstração interativa — V13](https://emanuellyarj.github.io/inova-portal/) · [Consultar código da demonstração](./index.html)
+
+> Case de estratégia de produto, governança de inovação e transformação digital. A demonstração pública utiliza exclusivamente dados fictícios.
 
 ## Contexto estratégico
 
-Na liderança de Inovação, o desafio não se limita a desenvolver automações: envolve transformar entregas tecnológicas em capacidade operacional, visibilidade gerencial e conhecimento acessível à organização.
+O desafio da liderança de inovação vai além de desenvolver automações: envolve transformar entregas tecnológicas em capacidade operacional, conhecimento acessível e visibilidade gerencial.
 
-A dispersão das soluções em pastas de rede dificultava a descoberta de recursos existentes, a gestão do portfólio e a comunicação do valor gerado ao negócio.
+A dispersão das soluções em pastas de rede dificultava a descoberta dos recursos existentes, a gestão do portfólio e a comunicação do valor gerado ao negócio.
 
-## Decisão de produto
+## Estratégia de produto
 
-Concebi a INOVA como um ponto central de governança do portfólio de inovação, estruturado em três dimensões:
+Concebi a INOVA como uma central de gestão do portfólio de inovação, conectando três dimensões:
 
 | Dimensão | Proposta de valor |
 | --- | --- |
-| **Inteligência de negócio** | Traduzir entregas técnicas em indicadores de tempo, produtividade e valor econômico estimado. |
-| **Governança de inovação** | Consolidar soluções, organizar demandas, priorizar projetos e dar transparência às entregas. |
-| **Adoção tecnológica** | Democratizar o acesso às automações e ao conhecimento, reduzindo barreiras para os colaboradores. |
+| Inteligência de negócio | Traduzir entregas técnicas em indicadores de tempo, produtividade e valor econômico estimado. |
+| Governança de inovação | Consolidar soluções, organizar demandas, priorizar projetos e dar visibilidade às entregas. |
+| Adoção tecnológica | Facilitar o acesso às automações e ao conhecimento, reduzindo barreiras para os colaboradores. |
 
-A experiência foi desenhada para atender simultaneamente à diretoria, às áreas operacionais e à liderança de inovação, com navegação sem login individual no ambiente interno previsto e gestão administrativa centralizada.
+A experiência atende às necessidades da diretoria, das áreas operacionais e da liderança de inovação, com gestão administrativa centralizada.
 
-## Implementação técnica
+## Funcionalidades
+
+| Módulo | Finalidade |
+| --- | --- |
+| Painel executivo | Consolidar indicadores de impacto e novidades. |
+| Catálogo de automações | Organizar soluções por departamento, tecnologia, ano e status. |
+| Gestão de projetos | Acompanhar prioridades, prazos, fila e evolução das entregas. |
+| Calculadora de impacto | Estimar economia de tempo e valor econômico a partir de parâmetros operacionais. |
+| Solicitações | Estruturar oportunidades de automação e apoiar sua análise e priorização. |
+| Biblioteca de conhecimento | Centralizar guias, orientações e recursos úteis. |
+| Espaço Inovação | Gerenciar registros, solicitações, projetos e conteúdos. |
+
+## Arquitetura e evolução tecnológica
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-663399?logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
 
-Protótipo interativo desenvolvido com **HTML5, CSS3, JavaScript Vanilla, SVG e LocalStorage**, sem dependências de build. A implementação contempla interface responsiva, filtros multidimensionais, formulários condicionais, cálculo de impacto e operações locais de gestão de registros.
+| Camada | Demonstração pública | Plataforma funcional |
+| --- | --- | --- |
+| Interface | HTML5, CSS3, JavaScript Vanilla e SVG | Interface web baseada na experiência validada do protótipo |
+| Persistência | LocalStorage, restrito ao navegador | PostgreSQL via Supabase |
+| Controle de acesso | Simulação administrativa local | Autenticação administrativa e políticas de acesso |
+| Infraestrutura | GitHub Pages | Cloudflare Workers e Static Assets |
+| Proteção | Ambiente demonstrativo isolado | Controles de acesso e Cloudflare Turnstile |
 
-A escolha por uma arquitetura inicialmente estática permitiu validar requisitos, experiência e fluxos de negócio antes de investir em infraestrutura e integração.
+A arquitetura inicialmente estática permitiu validar requisitos, experiência e fluxos de negócio antes da integração com serviços de infraestrutura e persistência compartilhada.
+
+## Evolução do produto
+
+- **Prototipação:** definição da proposta de valor, requisitos e experiência de navegação.
+- **V13:** consolidação da interface responsiva, indicadores, filtros, fluxos administrativos e gestão do portfólio.
+- **Plataforma funcional:** integração com banco de dados, autenticação administrativa e infraestrutura web, com homologação funcional realizada.
+
+A publicação definitiva da plataforma funcional não é representada por este repositório.
 
 ## Liderança e execução
 
-Minha atuação conecta diagnóstico de negócio, definição de estratégia de produto, priorização de requisitos, desenho da experiência e desenvolvimento assistido por IA. O projeto evidencia uma abordagem orientada à resolução de problemas, à adoção de tecnologia e à mensuração de valor — não apenas à entrega de software.
+Minha atuação conecta diagnóstico de negócio, estratégia de produto, priorização de requisitos, desenho da experiência, governança e desenvolvimento assistido por IA.
 
-## Estágio do produto
+O projeto evidencia uma abordagem orientada à resolução de problemas, à adoção tecnológica e à mensuração de valor, integrando decisões de negócio e tecnologia ao longo da evolução do produto.
 
-Este repositório apresenta a prova de conceito interativa, com dados fictícios e persistência local. Não representa resultados operacionais aferidos nem um ambiente corporativo em produção. A evolução prevista contempla API, banco de dados, autenticação administrativa e implantação segura.
+## Demonstração e privacidade
 
-Para executar localmente, abra o arquivo `index.html` no navegador.
+Este repositório disponibiliza exclusivamente a demonstração interativa V13, independente da plataforma funcional. Os dados e indicadores são fictícios e ilustrativos, não constituindo resultados operacionais aferidos.
+
+As alterações realizadas na demonstração permanecem no navegador. O espaço administrativo é uma simulação sem autenticação real. Não insira informações corporativas, pessoais ou credenciais.
+
+O código de integração, as configurações privadas e os endereços dos ambientes operacionais não fazem parte deste portfólio.
+
+Para executar localmente, abra o arquivo `index.html` no navegador. Não há necessidade de instalação ou build.
 
 ---
 
