@@ -1,83 +1,112 @@
-# INOVA | Innovation & Automation Hub
+# INOVA
+### Innovation & Automation Hub
 
-**Da automação pontual à gestão estratégica da inovação.**
+**Transformar automações em capacidade organizacional — com governança, visibilidade e inteligência de negócio.**
 
-[Explorar demonstração interativa — V13](https://emanuellyarj.github.io/inova-portal/) · [Consultar código da demonstração](./index.html)
+Case de estratégia de produto, arquitetura de soluções e liderança de inovação.
 
-> Case de estratégia de produto, governança de inovação e transformação digital. A demonstração pública utiliza exclusivamente dados fictícios.
-
-## Contexto estratégico
-
-O desafio da liderança de inovação vai além de desenvolver automações: envolve transformar entregas tecnológicas em capacidade operacional, conhecimento acessível e visibilidade gerencial.
-
-A dispersão das soluções em pastas de rede dificultava a descoberta dos recursos existentes, a gestão do portfólio e a comunicação do valor gerado ao negócio.
-
-## Estratégia de produto
-
-Concebi a INOVA como uma central de gestão do portfólio de inovação, conectando três dimensões:
-
-| Dimensão | Proposta de valor |
-| --- | --- |
-| Inteligência de negócio | Traduzir entregas técnicas em indicadores de tempo, produtividade e valor econômico estimado. |
-| Governança de inovação | Consolidar soluções, organizar demandas, priorizar projetos e dar visibilidade às entregas. |
-| Adoção tecnológica | Facilitar o acesso às automações e ao conhecimento, reduzindo barreiras para os colaboradores. |
-
-A experiência atende às necessidades da diretoria, das áreas operacionais e da liderança de inovação, com gestão administrativa centralizada.
-
-## Funcionalidades
-
-| Módulo | Finalidade |
-| --- | --- |
-| Painel executivo | Consolidar indicadores de impacto e novidades. |
-| Catálogo de automações | Organizar soluções por departamento, tecnologia, ano e status. |
-| Gestão de projetos | Acompanhar prioridades, prazos, fila e evolução das entregas. |
-| Calculadora de impacto | Estimar economia de tempo e valor econômico a partir de parâmetros operacionais. |
-| Solicitações | Estruturar oportunidades de automação e apoiar sua análise e priorização. |
-| Biblioteca de conhecimento | Centralizar guias, orientações e recursos úteis. |
-| Espaço Inovação | Gerenciar registros, solicitações, projetos e conteúdos. |
-
-## Arquitetura e evolução tecnológica
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-663399?logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
-
-| Camada | Demonstração pública | Plataforma funcional |
-| --- | --- | --- |
-| Interface | HTML5, CSS3, JavaScript Vanilla e SVG | Interface web baseada na experiência validada do protótipo |
-| Persistência | LocalStorage, restrito ao navegador | PostgreSQL via Supabase |
-| Controle de acesso | Simulação administrativa local | Autenticação administrativa e políticas de acesso |
-| Infraestrutura | GitHub Pages | Cloudflare Workers e Static Assets |
-| Proteção | Ambiente demonstrativo isolado | Controles de acesso e Cloudflare Turnstile |
-
-A arquitetura inicialmente estática permitiu validar requisitos, experiência e fluxos de negócio antes da integração com serviços de infraestrutura e persistência compartilhada.
-
-## Evolução do produto
-
-- **Prototipação:** definição da proposta de valor, requisitos e experiência de navegação.
-- **V13:** consolidação da interface responsiva, indicadores, filtros, fluxos administrativos e gestão do portfólio.
-- **Plataforma funcional:** integração com banco de dados, autenticação administrativa e infraestrutura web, com homologação funcional realizada.
-
-A publicação definitiva da plataforma funcional não é representada por este repositório.
-
-## Liderança e execução
-
-Minha atuação conecta diagnóstico de negócio, estratégia de produto, priorização de requisitos, desenho da experiência, governança e desenvolvimento assistido por IA.
-
-O projeto evidencia uma abordagem orientada à resolução de problemas, à adoção tecnológica e à mensuração de valor, integrando decisões de negócio e tecnologia ao longo da evolução do produto.
-
-## Demonstração e privacidade
-
-Este repositório disponibiliza exclusivamente a demonstração interativa V13, independente da plataforma funcional. Os dados e indicadores são fictícios e ilustrativos, não constituindo resultados operacionais aferidos.
-
-As alterações realizadas na demonstração permanecem no navegador. O espaço administrativo é uma simulação sem autenticação real. Não insira informações corporativas, pessoais ou credenciais.
-
-O código de integração, as configurações privadas e os endereços dos ambientes operacionais não fazem parte deste portfólio.
-
-Para executar localmente, abra o arquivo `index.html` no navegador. Não há necessidade de instalação ou build.
+[Explorar a demonstração interativa](https://emanuellyarj.github.io/inova-portal/) · [Código da demonstração](./index.html)
 
 ---
 
-**Emanuelly | Innovation Leadership · Business & Technology · Digital Transformation**
+## 01 — O desafio de negócio
+
+Desenvolver automações resolve problemas específicos. Transformar essas entregas em uma capacidade organizacional exige algo além: um portfólio acessível, critérios de priorização, indicadores de impacto e uma visão integrada das iniciativas.
+
+Em um contexto de operações contábeis, identifiquei que a dispersão das soluções dificultava sua descoberta, a adoção pelas equipes e a comunicação do valor gerado à liderança.
+
+Concebi a INOVA para conectar essas necessidades em um único produto, aproximando estratégia, tecnologia e operação.
+
+## 02 — A solução
+
+A INOVA organiza o ciclo de gestão da inovação: da identificação de oportunidades à disponibilização de soluções e à avaliação de impacto.
+
+| Público | Valor entregue pela proposta |
+| --- | --- |
+| Diretoria | Visibilidade do portfólio e dos indicadores de produtividade e impacto econômico estimado. |
+| Liderança de inovação | Organização das demandas, priorização de projetos e gestão das entregas. |
+| Equipes operacionais | Acesso centralizado às automações, orientações e canais de solicitação. |
+
+### Experiência do produto
+
+| Capacidade | Aplicação |
+| --- | --- |
+| Inteligência gerencial | Painel executivo e indicadores consolidados. |
+| Descoberta de soluções | Catálogo de automações com filtros multidimensionais. |
+| Gestão do portfólio | Acompanhamento de projetos, prioridades e evolução das entregas. |
+| Mensuração de valor | Calculadora de economia de tempo e impacto econômico estimado. |
+| Gestão de demandas | Registro estruturado de oportunidades de automação. |
+| Gestão do conhecimento | Biblioteca de guias e recursos. |
+| Governança | Espaço administrativo para gestão centralizada dos registros. |
+
+## 03 — Engenharia e decisões arquiteturais
+
+A evolução técnica foi orientada pela maturidade do produto: primeiro validar a experiência e os fluxos de negócio; depois integrar persistência compartilhada, autenticação e infraestrutura web.
+
+| Camada | Demonstração pública V13 | Plataforma funcional |
+| --- | --- | --- |
+| Front-end | HTML5, CSS3, JavaScript Vanilla, SVG | Interface web baseada na experiência V13 |
+| Dados | LocalStorage | PostgreSQL / Supabase |
+| Identidade e acesso | Simulação local | Supabase Auth e políticas de acesso RLS |
+| Infraestrutura | GitHub Pages | Cloudflare Workers e Static Assets |
+| Proteção | Demonstração independente | Controles de acesso e Cloudflare Turnstile |
+
+**Decisões de engenharia**
+
+- Prototipação sem dependências de build para reduzir a complexidade inicial e acelerar a validação.
+- Separação entre a demonstração pública e a implementação funcional para preservar informações corporativas.
+- Persistência compartilhada e autenticação administrativa para evoluir da simulação local à gestão centralizada.
+- Interface responsiva e navegação orientada à descoberta para reduzir barreiras de adoção.
+
+## 04 — Do conceito à homologação
+
+| Etapa | Entrega |
+| --- | --- |
+| Discovery | Diagnóstico do problema, definição de públicos e proposta de valor. |
+| Product design | Estruturação dos módulos, experiência e fluxos de gestão. |
+| Prototipação V13 | Interface interativa, filtros, indicadores, formulários e operações locais de gestão. |
+| Integração | Banco de dados, autenticação administrativa e infraestrutura web. |
+| Homologação | Validação funcional da plataforma integrada. |
+
+A demonstração pública representa a V13. A plataforma funcional foi homologada, mas sua publicação definitiva não é representada por este repositório.
+
+## 05 — Impacto e critérios de sucesso
+
+O valor da INOVA não se limita à quantidade de automações cadastradas. A proposta é estabelecer condições para acompanhar:
+
+- Adoção e descoberta das soluções pelas equipes.
+- Economia de tempo e impacto econômico das automações.
+- Visibilidade, priorização e evolução do portfólio.
+- Acesso ao conhecimento e redução da dispersão de informações.
+
+Esses são objetivos de negócio e dimensões de mensuração, não resultados operacionais comprovados. Os indicadores da demonstração são exclusivamente ilustrativos.
+
+## 06 — Minha atuação
+
+Conduzi a concepção e a evolução do produto, conectando diagnóstico operacional, estratégia de tecnologia e execução técnica.
+
+| Competência | Aplicação no projeto |
+| --- | --- |
+| Pensamento estratégico | Transformação de uma necessidade operacional em uma proposta de produto. |
+| Product ownership | Definição de requisitos, prioridades, módulos e critérios de validação. |
+| Arquitetura de soluções | Evolução de um protótipo estático para uma arquitetura web integrada. |
+| Execução técnica | Desenvolvimento assistido por IA, integração tecnológica e homologação funcional. |
+| Liderança de inovação | Alinhamento entre necessidades de negócio, governança e adoção tecnológica. |
+
+A INOVA sintetiza minha abordagem profissional: compreender o problema, avaliar alternativas, estruturar a solução e conectar decisões técnicas ao valor esperado para o negócio.
+
+---
+
+## Explorar o projeto
+
+Acesse a [demonstração interativa V13](https://emanuellyarj.github.io/inova-portal/) ou abra o arquivo `index.html` localmente. Não há necessidade de instalação ou build.
+
+**Nota de privacidade:** este portfólio contém dados fictícios e persistência local no navegador. A administração demonstrativa não possui autenticação real. Não insira dados pessoais, corporativos ou credenciais. O código de integração e os endereços dos ambientes operacionais não são divulgados.
+
+---
+
+**Emanuelly Araújo**
+
+Innovation Leadership · Technology Strategy · Automation & Applied AI
+
+[GitHub](https://github.com/EmanuellyArj) · [LinkedIn](https://linkedin.com/in/emanuellyaraujo)
